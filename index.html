@@ -1,10 +1,24 @@
 <!DOCTYPE html>
-<html lang="nl-NL">
+<html lang="nl">
 <head>
-<meta charset="UTF-8">
-<title>CREM</title>
-<meta http-equiv="refresh" content="0; url=nl/index.html">
-<link rel="canonical" href="nl/index.html">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CREM – Working on sustainability</title>
+<link rel="alternate" hreflang="nl" href="nl/index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<script>
+  // Open the language the visitor's browser prefers (Dutch unless English comes first).
+  (function () {
+    var langs = navigator.languages || [navigator.language || "nl"];
+    for (var i = 0; i < langs.length; i++) {
+      var l = (langs[i] || "").toLowerCase();
+      if (l.indexOf("nl") === 0) break;
+      if (l.indexOf("en") === 0) { location.replace("en/index.html"); return; }
+    }
+    location.replace("nl/index.html");
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=nl/index.html"></noscript>
 </head>
-<body><p><a href="nl/index.html">CREM</a></p></body>
+<body><p><a href="nl/index.html">CREM (Nederlands)</a> · <a href="en/index.html">CREM (English)</a></p></body>
 </html>
